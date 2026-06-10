@@ -7,8 +7,8 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
-![Drink](<img width="1920" height="1080" alt="Screenshot (1056)" src="https://github.com/user-attachments/assets/1d64e0a2-1fff-4394-a376-4ca9e06e9b90" />/drink.png)
-![Drink]<img width="1920" height="1080" alt="Screenshot (1057)" src="https://github.com/user-attachments/assets/9151b66c-3662-41be-9562-331154e6b728" />/drink.png)
+(<img width="1920" height="1080" alt="Screenshot (1056)" src="https://github.com/user-attachments/assets/1d64e0a2-1fff-4394-a376-4ca9e06e9b90" />/drink.png)
+(<img width="1920" height="1080" alt="Screenshot (1057)" src="https://github.com/user-attachments/assets/9151b66c-3662-41be-9562-331154e6b728" />/drink.png)
 
 
 ## About Laravel
